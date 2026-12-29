@@ -1,0 +1,13 @@
+seuil_min = 18.00
+seuil_max = 26.00
+intervalle_mesure = 300
+alertes_consecutives = 3
+hysteresis = 1.00
+ecart_niveau1 = 2.00
+ecart_niveau2 = 5.00
+critique_immediat = 0
+capteur_mode = aleatoire
+temperature_fixe = 22.00
+capteur_pas = 1.00
+capteur_perturbation = 1.50
+graine = 42
