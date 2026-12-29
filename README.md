@@ -171,4 +171,4 @@ Le programme de tests (`make test`) contrôle notamment : la validation de la co
 
 ## 9. Auteur
 
-Achref AHMDI, ENSI, 2025-2026.
+Achref AHMDI, SESAME, 2026-2027.
