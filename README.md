@@ -1,6 +1,6 @@
 # Contrôleur Intelligent de Température (IOT)
 
-Projet de programmation C avancée, École Nationale des Sciences de l'Informatique (ENSI), Tunis, 2025-2026.
+Projet de programmation C avancée, SESAME, Tunis, 2026-2027.
 
 **Auteur :** Achref AHMDI
 **Sujet n°1 :** Application pour gérer un Contrôleur Intelligent de Température (keyword : IOT)
